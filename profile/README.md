@@ -11,6 +11,7 @@ Also, sometimes, I compose music as well.
 ## Links
 
 Here are additional links to other profiles I own:
+* [GitLab](https://gitlab.com/axelkarlsson)
 * [Codeberg](https://codeberg.org/axelkarlsson)
 * [GrapheneOS Forum](https://discuss.grapheneos.org/u/ClickClickDrone)
 
