@@ -5,7 +5,8 @@ Thanks for checking out my GitHub profile!
 I work with, and have worked in several languages, like Swift, TypeScript, Python and C, primarily.  
 Currently, I am busy working with my [security-focused hypervisor](https://github.com/VMSeal).
 
-Outside of that I am generally interested in topics regarding GrapheneOS, iOS/macOS development and infosec.
+Outside of that I am generally interested in topics regarding GrapheneOS, iOS/macOS development and infosec.  
+Also, sometimes, I compose music as well.
 
 ## Links
 
