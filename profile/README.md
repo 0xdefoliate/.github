@@ -16,7 +16,4 @@ Here are additional links to other profiles I own:
 
 ## Contact
 
-I'd prefer if you contacted me on [my Mastodon account](https://mastodon.social/@axelkarlsson).
-
-You may also email me at **git *at* axelkarlsson *dot* se**.  
-I will not read any spam sent.
+I prefer if you contact me on [my Mastodon account](https://mastodon.social/@axelkarlsson).
