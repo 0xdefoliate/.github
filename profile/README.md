@@ -17,4 +17,4 @@ Here are additional links to other profiles I own:
 
 ## Contact
 
-I prefer if you contact me on [my Mastodon account](https://mastodon.social/@axelkarlsson).
+See [ways of contacting me on my website here](https://axelkarlsson.se/kontakt) *(in Swedish)*.
