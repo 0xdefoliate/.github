@@ -17,4 +17,15 @@ Here are additional links to other profiles I own:
 
 ## Contact
 
-See [ways of contacting me on my website here](https://axelkarlsson.se/kontakt) *(in Swedish)*.
+You can contact me with any of the following methods:
+
+### Email
+
+* [contact@axelkarlsson.se](mailto:contact@axelkarlsson.se)
+
+### Matrix
+
+* @me:axelkarlsson.se
+
+**NOTE:** I may not accept your invite if I don't recognise your username *or*  
+if you haven't sent me an email before-hand regarding why you want to communicate with me.
