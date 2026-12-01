@@ -25,6 +25,10 @@ You can contact me with any of the following methods:
 
 ### Matrix
 
+**IMPORTANT:** My Matrix server is out of order and will be replaced, thus I cannot be reached there for the time-being!
+
+---
+
 * @me:axelkarlsson.se
 
 **NOTE:** I may not accept your invite if I don't recognise your username *or*  
